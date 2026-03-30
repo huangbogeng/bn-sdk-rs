@@ -1,0 +1,12 @@
+[package]
+name = "bn-strategy"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bn-core = { workspace = true }
+bn-market = { workspace = true }
+bn-trade = { workspace = true }
+disruptor = { workspace = true }
+log = { workspace = true }
+anyhow = { workspace = true }

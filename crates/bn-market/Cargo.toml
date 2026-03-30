@@ -1,0 +1,22 @@
+[package]
+name = "bn-market"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bn-core = { workspace = true }
+bn-network = { workspace = true }
+disruptor = { workspace = true }
+tungstenite = { workspace = true }
+url = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+log = { workspace = true }
+env_logger = { workspace = true }
+anyhow = { workspace = true }
+chrono = { workspace = true }
+
+# Examples
+[[example]]
+name = "subscribe"
+path = "examples/subscribe.rs"

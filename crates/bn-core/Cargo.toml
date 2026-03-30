@@ -1,0 +1,12 @@
+[package]
+name = "bn-core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+chrono = { workspace = true }
+disruptor = { workspace = true } # Actually core might not need disruptor if it just defines structs, but let's see.
+# If Event is just a struct, we don't need disruptor here unless we implement traits from it.
+# Disruptor-rs doesn't require traits for events, just Sized + Default + Clone usually for initialization.

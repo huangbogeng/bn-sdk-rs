@@ -1,0 +1,11 @@
+[package]
+name = "monitor"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bn-core = { workspace = true }
+bn-market = { workspace = true }
+disruptor = { workspace = true }
+log = { workspace = true }
+env_logger = { workspace = true }
